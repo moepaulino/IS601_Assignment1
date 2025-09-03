@@ -8,3 +8,4 @@ head - displays the first few lines of a file (-n specifies X amount of lines st
 ps - displays the running processes (-aux option shows all processes, ps aux shows running processes with detailed info)
 top - monitor your system's processes in real-time in a dynamic view
 whoami - displays the current username
+uptime - shows the uptime of the current system
