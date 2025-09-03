@@ -7,3 +7,4 @@ cat - views the contents of the specified file
 head - displays the first few lines of a file (-n specifies X amount of lines starting from the beginning of the file; otherwise the first ten lines are shown)
 ps - displays the running processes (-aux option shows all processes, ps aux shows running processes with detailed info)
 top - monitor your system's processes in real-time in a dynamic view
+whoami - displays the current username
