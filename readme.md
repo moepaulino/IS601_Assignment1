@@ -2,3 +2,4 @@ ls - this command lists the contents of your current directory (includes directo
 cd - this command changes your directory to the path specified (.. brings you back one folder, ~ and / are alternative dir's)
 pwd - this command displays your current working directory
 mkdir - this command creates a directory given that it doesn't already exist
+mv - move/rename files and directories (renames file if you're still in the same directory, otherwise it'll move the file to a new directory)
