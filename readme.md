@@ -10,4 +10,5 @@ top - monitor your system's processes in real-time in a dynamic view
 whoami - displays the current username
 uptime - shows the uptime of the current system
 ping - sends ICMP echo requests to a specified host to check connectivity (example: ping google.com, or ping 8.8.8.8)
-sudo adduser - create a new user account on the system with the specified username (example: sudo adduser johnsmith) 
+sudo adduser - create a new user account on the system with the specified username (example: sudo adduser johnsmith)
+git status - shows the modified files in your working directory that are staged for your next commit" 
