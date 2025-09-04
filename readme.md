@@ -13,4 +13,5 @@ ping - sends ICMP echo requests to a specified host to check connectivity (examp
 sudo adduser - create a new user account on the system with the specified username (example: sudo adduser johnsmith)
 git status - shows the modified files in your working directory that are staged for your next commit"
 git init - initializes an existing directory as a git repo
-git branch - create a new branch at the current commit (git branch [branch-name]) 
+git branch - create a new branch at the current commit (git branch [branch-name])
+git checkout - switches to another branch and check it out into your working directory 
