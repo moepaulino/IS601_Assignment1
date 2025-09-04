@@ -14,4 +14,5 @@ sudo adduser - create a new user account on the system with the specified userna
 git status - shows the modified files in your working directory that are staged for your next commit"
 git init - initializes an existing directory as a git repo
 git branch - create a new branch at the current commit (git branch [branch-name])
-git checkout - switches to another branch and check it out into your working directory 
+git checkout - switches to another branch and check it out into your working directory
+git log - shows all commits in the current branch's history 
